@@ -4,6 +4,7 @@ import path from "path";
 
 export default defineConfig({
   plugins: [react()],
+  base: "/portfolio/",
   test: {
     environment: "jsdom",
     globals: true,
@@ -14,3 +15,4 @@ export default defineConfig({
     alias: { "@": path.resolve(__dirname, "./src") },
   },
 });
+  
